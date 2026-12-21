@@ -16,7 +16,7 @@
 const sahil = {
   location:   "Roorkee, India 📍",
   roles:      ["Freelance Software Engineer @ Studio 3", "Software Developer Consultant @ Creditors Academy"],
-  stack:      ["Node.js", "React", "Next.js", "PostgreSQL", "MongoDB", "Redis", "Python", "AWS"],
+  stack:      ["Node.js", "React", "Next.js", "PostgreSQL", "MongoDB", "Redis", "Python", "Flutter", "AWS"],
   proudOf:    "~30% faster APIs with Redis caching",
   exploring:  ["Web3", "WebAssembly", "System design"],
   offline:    ["editing videos 🎬", "running hackathons 🧑‍💻"],
@@ -33,7 +33,7 @@ const sahil = {
   <br/>
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma,docker,aws,linux,git&theme=dark&perline=9" alt="Data and infra" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=flutter,java,cpp,androidstudio,html,css&theme=dark" alt="Languages and mobile" />
+  <img src="https://skillicons.dev/icons?i=flutter,firebase,androidstudio,java,cpp,html,css&theme=dark" alt="Languages and mobile" />
 </div>
 
 <br/>
@@ -57,16 +57,28 @@ const sahil = {
 **@ Studio 3**
 
 <img src="https://img.shields.io/badge/%F0%9F%93%B1_apps-iOS_%2B_Android-FF6B00?style=for-the-badge&labelColor=000000" alt="📱 apps: iOS + Android"/>
-<img src="https://img.shields.io/badge/%F0%9F%8E%9F%EF%B8%8F_ticketing-Apple_%26_Google_Wallet-FF6B00?style=for-the-badge&labelColor=000000" alt="🎟️ ticketing: Apple & Google Wallet"/>
-<img src="https://img.shields.io/badge/%E2%98%81%EF%B8%8F_AWS-EC2_%C2%B7_RDS_%C2%B7_S3-FF6B00?style=for-the-badge&labelColor=000000" alt="☁️ AWS: EC2 · RDS · S3"/>
+<img src="https://img.shields.io/badge/%F0%9F%8E%9F%EF%B8%8F_ticketing-QR_%2B_Wallet-FF6B00?style=for-the-badge&labelColor=000000" alt="🎟️ ticketing: QR + Wallet"/>
+<img src="https://img.shields.io/badge/%F0%9F%94%94_push-Firebase-FF6B00?style=for-the-badge&labelColor=000000" alt="🔔 push: Firebase"/>
+<img src="https://img.shields.io/badge/%E2%98%81%EF%B8%8F_AWS-EC2_%C2%B7_RDS_%C2%B7_S3_%C2%B7_SES-FF6B00?style=for-the-badge&labelColor=000000" alt="☁️ AWS: EC2 · RDS · S3 · SES"/>
 
-- Building **iOS and Android apps** with Flutter, from the first screen to the App Store and Google Play
-- Building the **backend** of a production mobile app, from API design to running it live
-- Built a complete **ticketing system**, with tickets that save to **Apple Wallet** and **Google Wallet**
-- Designing and building **REST APIs** in Python and Flask on PostgreSQL, with third-party **payments**
-- Running production on **AWS**: **EC2** for servers, **RDS** for PostgreSQL, **S3** buckets for storage
+**📱 Mobile (iOS + Android)**
+- Building **iOS and Android apps** in Flutter, from the first screen to **App Store Connect** and **Google Play**
+- **Push notifications** with Firebase Cloud Messaging and APNs
+- **Real-time chat** with Socket.IO, **in-app payments** with Stripe
+- Native maps on each platform (Apple Maps on iOS, Google Maps on Android), deep links and offline caching
 
-<sub>`Python` `Flask` `PostgreSQL` `Redis` `AWS` `Flutter`</sub>
+**🎟️ Ticketing**
+- Built a complete **ticketing system**: QR tickets, in-app scanning at the door, PDF tickets, and passes that save to **Apple Wallet** and **Google Wallet**
+
+**⚙️ Backend**
+- Designing and building **REST APIs** in Python and Flask on PostgreSQL
+- **Payments and payouts** on Stripe, background jobs with **Celery**, schema changes with **Alembic**
+
+**☁️ Cloud (AWS)**
+- **EC2** behind nginx, **RDS** for PostgreSQL, **S3** + **CloudFront** for media
+- **ElastiCache** for Redis, **SES** for email, **Route 53** for DNS
+
+<sub>`Flutter` `iOS` `Android` `Python` `Flask` `PostgreSQL` `Redis` `Celery` `Firebase` `Stripe` `Socket.IO` `AWS`</sub>
 
 </td>
 </tr>
