@@ -40,39 +40,92 @@ const sahil = {
 
 ## 💼 Where I've been
 
-> ### 💻 Freelance Software Engineer · Studio 3
-> `Nov 2025 – now` &nbsp;·&nbsp; `Remote · Freelance`
->
-> - Building **iOS and Android apps** with Flutter, from the first screen to the App Store and Google Play
-> - Building the **backend** of a production mobile app, from API design to running it live
-> - Built a complete **ticketing system**, with tickets that save to **Apple Wallet** and **Google Wallet**
-> - Designing and building **REST APIs** in Python and Flask on PostgreSQL
-> - Integrate third-party services, including **payments**
-> - Set up and run production on **AWS**: **EC2** for servers, **RDS** for PostgreSQL, **S3** buckets for storage
-> - Work closely with the client to turn requirements into shipped features
->
-> ![Python](https://img.shields.io/badge/Python-1d2b3a?style=flat-square&logo=python&logoColor=FFD43B) ![Flask](https://img.shields.io/badge/Flask-1f2328?style=flat-square&logo=flask&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1d2b3a?style=flat-square&logo=postgresql&logoColor=4169E1) ![Redis](https://img.shields.io/badge/Redis-2b1515?style=flat-square&logo=redis&logoColor=FF4438) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logoColor=FF9900) ![Flutter](https://img.shields.io/badge/Flutter-0d2333?style=flat-square&logo=flutter&logoColor=02569B)
+<table>
+<tr>
+<td width="150" align="center" valign="top">
 
-> ### 🏢 Software Developer Consultant · Creditors Academy
-> `May 2025 – now` &nbsp;·&nbsp; `Roorkee · Hybrid`
->
-> - **Now:** building the backend of **Virtual Studio**, an AI-avatar video editor for instructional designers
-> - Built the backend of a **publishing platform for ebooks and authors**
-> - Built and run a **production LMS for 500+ learners** on Node.js, PostgreSQL and MongoDB
-> - Added a **Redis** caching layer that cut average API response time by **~30%**
-> - Set up end-to-end deploys on VPS servers, covering server setup, environment config and releases
-> - Work across the React frontend and the Node.js / PostgreSQL backend of the internal platform
->
-> ![Node.js](https://img.shields.io/badge/Node.js-1b2b1b?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1d2b3a?style=flat-square&logo=postgresql&logoColor=4169E1) ![MongoDB](https://img.shields.io/badge/MongoDB-0b2b1a?style=flat-square&logo=mongodb&logoColor=47A248) ![Redis](https://img.shields.io/badge/Redis-2b1515?style=flat-square&logo=redis&logoColor=FF4438) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+<img src="https://img.shields.io/badge/NOV_2025_%E2%86%92_NOW-FF6B00?style=for-the-badge" alt="NOV 2025 → NOW"/>
 
-> ### ⚙️ Backend Developer Intern · Farmicon India
-> `Feb – May 2024` &nbsp;·&nbsp; `Roorkee`
->
-> - Designed and built the **REST APIs** that connect the mobile app and website to the server
-> - Refactored the Node.js backend and tuned database queries, making the system **25% faster**
-> - Lowered query latency by restructuring indexes and improving ORM query patterns
->
-> ![Node.js](https://img.shields.io/badge/Node.js-1b2b1b?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![Express](https://img.shields.io/badge/Express-1f2328?style=flat-square&logo=express&logoColor=white) ![REST](https://img.shields.io/badge/REST_APIs-FF6B00?style=flat-square&logo=fastapi&logoColor=white)
+<sub>Remote · Freelance</sub>
+
+🟠
+
+</td>
+<td valign="top">
+
+### 💻 Freelance Software Engineer
+**@ Studio 3**
+
+<img src="https://img.shields.io/badge/%F0%9F%93%B1_apps-iOS_%2B_Android-FF6B00?style=for-the-badge&labelColor=000000" alt="📱 apps: iOS + Android"/>
+<img src="https://img.shields.io/badge/%F0%9F%8E%9F%EF%B8%8F_ticketing-Apple_%26_Google_Wallet-FF6B00?style=for-the-badge&labelColor=000000" alt="🎟️ ticketing: Apple & Google Wallet"/>
+<img src="https://img.shields.io/badge/%E2%98%81%EF%B8%8F_AWS-EC2_%C2%B7_RDS_%C2%B7_S3-FF6B00?style=for-the-badge&labelColor=000000" alt="☁️ AWS: EC2 · RDS · S3"/>
+
+- Building **iOS and Android apps** with Flutter, from the first screen to the App Store and Google Play
+- Building the **backend** of a production mobile app, from API design to running it live
+- Built a complete **ticketing system**, with tickets that save to **Apple Wallet** and **Google Wallet**
+- Designing and building **REST APIs** in Python and Flask on PostgreSQL, with third-party **payments**
+- Running production on **AWS**: **EC2** for servers, **RDS** for PostgreSQL, **S3** buckets for storage
+
+<sub>`Python` `Flask` `PostgreSQL` `Redis` `AWS` `Flutter`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="150" align="center" valign="top">
+
+<img src="https://img.shields.io/badge/MAY_2025_%E2%86%92_NOW-FF6B00?style=for-the-badge" alt="MAY 2025 → NOW"/>
+
+<sub>Roorkee · Hybrid</sub>
+
+🟠
+
+</td>
+<td valign="top">
+
+### 🏢 Software Developer Consultant
+**@ Creditors Academy**
+
+<img src="https://img.shields.io/badge/%F0%9F%8E%93_learners-500%2B-FF6B00?style=for-the-badge&labelColor=000000" alt="🎓 learners: 500+"/>
+<img src="https://img.shields.io/badge/%E2%9A%A1_APIs-~30%25_faster-FF6B00?style=for-the-badge&labelColor=000000" alt="⚡ APIs: ~30% faster"/>
+<img src="https://img.shields.io/badge/%F0%9F%A4%96_now-AI_video_studio-FF6B00?style=for-the-badge&labelColor=000000" alt="🤖 now: AI video studio"/>
+
+- **Now:** building the backend of **Virtual Studio**, an AI-avatar video editor for instructional designers
+- Built the backend of a **publishing platform for ebooks and authors**
+- Built and run a **production LMS for 500+ learners** on Node.js, PostgreSQL and MongoDB
+- Added a **Redis** caching layer that cut average API response time by **~30%**
+- Set up end-to-end deploys on VPS servers and work across the React and Node.js layers
+
+<sub>`Node.js` `PostgreSQL` `MongoDB` `Redis` `React` `Next.js`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="150" align="center" valign="top">
+
+<img src="https://img.shields.io/badge/FEB_%E2%86%92_MAY_2024-3A2410?style=for-the-badge" alt="FEB → MAY 2024"/>
+
+<sub>Roorkee</sub>
+
+⚪
+
+</td>
+<td valign="top">
+
+### ⚙️ Backend Developer Intern
+**@ Farmicon India**
+
+<img src="https://img.shields.io/badge/%F0%9F%9A%80_backend-25%25_faster-FF6B00?style=for-the-badge&labelColor=000000" alt="🚀 backend: 25% faster"/>
+<img src="https://img.shields.io/badge/%F0%9F%97%84%EF%B8%8F_queries-re--indexed-FF6B00?style=for-the-badge&labelColor=000000" alt="🗄️ queries: re-indexed"/>
+
+- Designed and built the **REST APIs** that connect the mobile app and website to the server
+- Refactored the Node.js backend and tuned database queries, making the system **25% faster**
+- Lowered query latency by restructuring indexes and improving ORM query patterns
+
+<sub>`Node.js` `Express` `REST APIs` `SQL`</sub>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
