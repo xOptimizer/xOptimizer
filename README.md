@@ -41,7 +41,7 @@ const sahil = {
 ## 💼 Where I've been
 
 > ### 💻 Freelance Software Engineer · Studio 3
-> `2026 – now` &nbsp;·&nbsp; `Remote · Freelance`
+> `Nov 2025 – now` &nbsp;·&nbsp; `Remote · Freelance`
 >
 > - Building **iOS and Android apps** with Flutter, from the first screen to the App Store and Google Play
 > - Building the **backend** of a production mobile app, from API design to running it live
